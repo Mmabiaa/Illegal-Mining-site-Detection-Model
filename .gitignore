@@ -1,0 +1,5 @@
+/dataset/*
+!/dataset/.gitkeep
+/logs/*
+.ipynb_checkpoints/*
+*.pyc
